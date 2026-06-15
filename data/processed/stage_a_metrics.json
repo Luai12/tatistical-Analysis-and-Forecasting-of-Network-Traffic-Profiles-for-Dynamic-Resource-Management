@@ -1,0 +1,14 @@
+{
+  "n_records_cleaned": 36862187,
+  "n_raw_csv_pass2": 44009843,
+  "n_unique_users": 94871,
+  "n_unique_app_class": 16,
+  "n_hourly_slice_rows": 1143,
+  "n_hourly_buckets": 381,
+  "time_min": "2018-02-10T01:00:00",
+  "time_max": "2018-03-04T23:00:00",
+  "lambda_t": {
+    "mean": 1442726.595500146,
+    "peak": 1838186.5936111112
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "input_fingerprint": {
+    "path": "C:\\Users\\Ul8ziz\\Downloads\\луаи_project\\data\\Applications_data_sample.csv",
+    "size": 3592255235,
+    "mtime": 1766015562.0
+  },
+  "cleaned_parquet": "C:\\Users\\Ul8ziz\\Downloads\\луаи_project\\data\\processed\\cleaned_traffic.parquet",
+  "meta": {
+    "rows_raw_pass1": 44009843,
+    "rows_raw_pass2": 44009843,
+    "rows_clean": 36862187,
+    "elapsed_pass1": 53.88169890001882,
+    "elapsed_pass2": 183.4539500999963,
+    "tukey": {
+      "n_used": 44009843,
+      "method": "random_sample_n=8000000",
+      "q1": 5382.0,
+      "q3": 148383.0,
+      "iqr": 143001.0
+    },
+    "tukey_low": -423621.0,
+    "tukey_high": 577386.0,
+    "unique_app_class_labels_seen": 16,
+    "app_class_labels_seen": [
+      "db transactions",
+      "file systems",
+      "file transfer",
+      "games",
+      "instant messaging applications",
+      "legacy protocols",
+      "mail",
+      "music streaming",
+      "network operation",
+      "others",
+      "p2p applications",
+      "security",
+      "streaming applications",
+      "terminals",
+      "voip",
+      "web applications"
+    ]
+  }
+}
